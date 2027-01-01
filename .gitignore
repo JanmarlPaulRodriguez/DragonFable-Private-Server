@@ -23,3 +23,6 @@
 
 /SERVER.md
 /reference_data/
+
+# Claude Code: approved commands are saved here, with any password or key typed in them
+**/.claude/settings.local.json
